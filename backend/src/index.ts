@@ -1,7 +1,7 @@
 import express from 'express';
 import cors from 'cors';
 import { ENV } from './config/env'; 
-import { clerkMiddleware } from '@clerk/express'
+import { clerkMiddleware } from '@clerk/express';
 
 const app = express();
 
@@ -16,7 +16,7 @@ app.get("/", (req, res) => {
         message: "Welcome to SpotShare API - Powered by PostgreSQL, Drizzle ORM & Clerk Auth",
         endpoints: {
             users: "/api/users",
-            products: "/api/spot",
+            spots: "/api/spot",
             comments: "/api/comments",
         },
     });
